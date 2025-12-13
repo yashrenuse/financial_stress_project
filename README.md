@@ -115,3 +115,52 @@ The Random Forest model provided the best balance between accuracy and reliabili
 ```bash
 git clone https://github.com/yashrenuse/financial_stress_project.git
 cd financial_stress_project
+
+pip install -r requirements.txt
+
+jupyter notebook
+
+financial_stress_project/
+│
+├── data/               # Dataset files
+├── notebooks/          # Jupyter notebooks
+├── models/             # Saved machine learning models
+├── requirements.txt    # Project dependencies
+├── README.md           # Project documentation
+
+✅ Results and Insights
+
+The system successfully predicts financial stress levels
+
+Income, expenses, and debt were identified as major contributing factors
+
+The Random Forest model achieved the highest accuracy
+
+The model demonstrates strong potential for real-world financial analysis
+
+Future Enhancements
+
+Use larger and real-world datasets
+
+Deploy the model using Flask or Streamlit
+
+Integrate real-time financial data
+
+Apply advanced deep learning techniques
+
+Build a user-friendly dashboard for stress monitoring
+
+👤 Author
+
+Yash Renuse
+
+GitHub: https://github.com/yashrenuse
+
+LinkedIn: https://www.linkedin.com/in/yash-renuse08
+
+📌 Conclusion
+
+This project demonstrates how machine learning can be effectively used to solve real-world financial problems. By automating financial stress prediction, the system provides an objective, scalable, and efficient solution that can support better financial planning and early intervention.
+
+⭐ If you find this project useful, consider giving it a star!
+
