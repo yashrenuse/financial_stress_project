@@ -161,6 +161,14 @@ LinkedIn: https://www.linkedin.com/in/yash-renuse08
 📌 Conclusion
 
 This project demonstrates how machine learning can be effectively used to solve real-world financial problems. By automating financial stress prediction, the system provides an objective, scalable, and efficient solution that can support better financial planning and early intervention.
+"
+📄 License
+This project is developed for academic and research purposes, with potential for commercial scalability in future versions.
 
+👤 Author
+Yash Renuse
+
+GitHub: https://github.com/yashrenuse
+LinkedIn: https://www.linkedin.com/in/yash-renuse08
 ⭐ If you find this project useful, consider giving it a star!
 
